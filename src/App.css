@@ -1,0 +1,55 @@
+/* Sayfanın genel görünümü - tüm sayfa için temel ayarlar */
+body{
+  margin: 0;                        /* Tarayıcının varsayılan margin'ini kaldırır */
+  padding: 0;                       /* Tarayıcının varsayılan padding'ini kaldırır */
+  font-family: Arial, sans-serif;   /* Sayfa genelinde kullanılacak font */
+  background-color: #2d5086;        /* Sayfanın arka plan rengi - koyu mavi */
+  box-sizing: border-box;           /* Padding ve border'ı toplam genişliğe dahil eder */
+  color: white;                     /* Varsayılan metin rengi - beyaz */
+}
+
+/* Form container - register formunun ana kutusu */
+form{
+  background-color: #1c355e;        /* Form arka planı - daha koyu mavi */
+  padding: 80px;                    /* Form içeriğinin etrafındaki boşluk */
+  border-radius: 10px;              /* Köşeleri yuvarlatır */
+  box-shadow: 0 10px 8px rgba(0,0,0,0.1); /* Form altında hafif gölge efekti */
+  max-width: 400px;                 /* Formun maksimum genişliği */
+  margin: 50px auto;                /* Form'u sayfada ortalamak için margin */
+}
+
+/* Input alanları - email, şifre vs. için giriş kutuları */
+input{
+  width: 100%;                      /* Input'un form genişliğini kaplaması */
+  padding: 10px;                    /* Input içindeki metin için boşluk */
+  margin: 10px 0 20px 0;           /* Input'lar arası boşluk (üst 10px, alt 20px) */
+  border: none;                     /* Input kenarlığını kaldırır */
+  border-radius: 5px;               /* Input köşelerini yuvarlatır */
+  font-size: 16px;                  /* Input içindeki yazı boyutu */
+}
+
+/* Ana App container - sayfanın ana düzen ayarları */
+.App{
+  display: flex;                    /* Flexbox düzeni kullanır */
+  justify-content: center;          /* İçeriği yatayda ortalar */
+  align-items: center;              /* İçeriği dikeyde ortalar */
+  height: 100vh;                    /* App'in yüksekliği tam ekran boyutu */
+}
+
+/* Submit butonu - formun gönder butonu */
+.btn{
+  background-color: #3659a0;        /* Buton arka plan rengi - orta ton mavi */
+  color: white;                     /* Buton yazı rengi */
+  border: none;                     /* Buton kenarlığını kaldırır */
+  padding: 10px 20px;              /* Buton içindeki boşluk (dikey 10px, yatay 20px) */
+  border-radius: 5px;               /* Buton köşelerini yuvarlatır */
+  cursor: pointer;                  /* Mouse ile üzerine gelince el işareti */
+  font-size: 16px;                  /* Buton yazı boyutu */
+  margin-top : 10px;               /* Butonun üstünde 10px boşluk */
+} 
+.error {
+  color: #ff6b6b;                   /* Hata mesajı rengi - açık kırmızı */
+  font-size: 14px;                  /* Hata mesajı yazı boyutu */
+  margin-top: -15px;                /* Hata mesajının üstünde boşluk */
+  margin-bottom: 10px;              /* Hata mesajının altında boşluk */
+}
